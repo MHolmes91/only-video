@@ -1,3 +1,5 @@
+export {};
+
 const onlyVideoLog = (s: string): void => console.log(`[only video] ${s}`);
 
 chrome.action.onClicked.addListener(async (tab: chrome.tabs.Tab) => {

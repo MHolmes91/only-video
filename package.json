@@ -1,6 +1,6 @@
 {
   "name": "only-video",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Chrome extension to show only video elements",
   "main": "background.js",
   "type": "module",
