@@ -8,6 +8,8 @@ Chrome extension to hide everything except video elements. On pages without a di
 
 Right-click the Only Video toolbar icon and choose **Options** to toggle **Show native video controls** (on by default). The setting adds or removes the HTML `controls` attribute the next time you activate Only Video on a direct or same-origin nested video. Cross-origin players keep their own controls.
 
+See the [privacy policy](PRIVACY.md) for how Only Video uses the Chrome `storage` permission.
+
 ## Prerequisites
 
 This project uses the latest Node.js LTS release (v22). The repository includes
